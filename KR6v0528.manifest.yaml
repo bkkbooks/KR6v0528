@@ -1,0 +1,4698 @@
+canonical_identifier: bkk:krp/KR6v0528/v1
+canonical_location: https://kanripo.org/bkk/KR6v0528/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 平山堂圖志
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/GA/GA040/GA040n0040.xml
+    old_id: GA040n0040
+  edition:
+    short: bkk
+editions:
+- short: 志彙
+  label: 志彙
+  source_xml_id: wit.orig
+- short: GA
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0528_000.yaml, hash: 'sha256:0a81a0c97606319b6d0bdc94dd4e697799e4e491ef5f6c9508048f512f9b96a6'}
+  - {seq: 1, filename: KR6v0528_001.yaml, hash: 'sha256:94a66d8a7660f40aff5940024bc5b0c849913352eee67c6797da73095dc63451'}
+  - {seq: 2, filename: KR6v0528_002.yaml, hash: 'sha256:ec88068dff76e9ea69f1ca6e0cdc56d029f212b20929c47a839d44cc8daa7635'}
+  - {seq: 3, filename: KR6v0528_003.yaml, hash: 'sha256:8cc804f0304c6449bb8ebf3346dceaa72e3d24aa80e6f6afe630bd3c71731b5c'}
+  - {seq: 4, filename: KR6v0528_004.yaml, hash: 'sha256:52f098cd78564132fdeeffedd5bb94a06de614882fd1dbc30850389231a2a398'}
+  - {seq: 5, filename: KR6v0528_005.yaml, hash: 'sha256:be0c02fa3e8555332b09e810ecde845f2edd7d9d719accd37ce555af49736752'}
+  - {seq: 6, filename: KR6v0528_006.yaml, hash: 'sha256:bf354dd71fc9ebcad9897904dd995b7e28df242d088df39ac34052f9ca549285'}
+  - {seq: 7, filename: KR6v0528_007.yaml, hash: 'sha256:f154d191d89db64ee55121aa9d01c09ab9b51591b6ca8763fe0668db07cf73eb'}
+  - {seq: 8, filename: KR6v0528_008.yaml, hash: 'sha256:b10262bc2e50f53795f021ae03da00b0c4ba337b9c3238ffb07ed9d4b630a30d'}
+  - {seq: 9, filename: KR6v0528_009.yaml, hash: 'sha256:6ac083fb2c821dfd7671e0bcce656ddde21f5a6ab362628c9f2bbb47e9ab7d40'}
+  - {seq: 10, filename: KR6v0528_010.yaml, hash: 'sha256:c0ae528508163cc52863b46d6dcca0a674083dad7032afd345b1391664ac7dfd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0528_000.markers.yaml, hash: 'sha256:7cdf48e810f1187bd85e1dddbc14c9eeea2286798cbb4575c9139327ffae0803'}
+  - {seq: 1, role: markers, filename: assets/KR6v0528_001.markers.yaml, hash: 'sha256:4bdd2c65e45ed17070536b79b3afded21827b4a9309cb9f3e4ffe6f3586f08a3'}
+  - {seq: 2, role: markers, filename: assets/KR6v0528_002.markers.yaml, hash: 'sha256:ec90816411070a913a8ac31e31ef3c3c32b006e3cf0c4e4529d36089d7afc1c9'}
+  - {seq: 3, role: markers, filename: assets/KR6v0528_003.markers.yaml, hash: 'sha256:3956b394b959cb5edef55556a43ec0178801161f777aebbb95b5fe8deae55c51'}
+  - {seq: 4, role: markers, filename: assets/KR6v0528_004.markers.yaml, hash: 'sha256:9320766f541b0b8888c01b76715b379e51c32fd4cb19504e90a21d945dab9484'}
+  - {seq: 5, role: markers, filename: assets/KR6v0528_005.markers.yaml, hash: 'sha256:b3b7924c46842200fa17e6e2029a1e4a9ad4f5a49baff55f76ca5cff203dcb89'}
+  - {seq: 6, role: markers, filename: assets/KR6v0528_006.markers.yaml, hash: 'sha256:a1a4b7e5b677b2a83acad1fe3f4ec6ec07ea43c3a977a034686b7c04f486f2f1'}
+  - {seq: 7, role: markers, filename: assets/KR6v0528_007.markers.yaml, hash: 'sha256:b69045509600fa9eeb3d5e76b2743f5b4d2148d885cce7a7a8615fb408ad45da'}
+  - {seq: 8, role: markers, filename: assets/KR6v0528_008.markers.yaml, hash: 'sha256:251c5c29f47b9fcf0c6c564f08a236d0cd31b96905ed87eddcae2210e9d4e725'}
+  - {seq: 9, role: markers, filename: assets/KR6v0528_009.markers.yaml, hash: 'sha256:d834936021834f9ddb622faf3fa01062296b199f00ace813ccc9f055fd4bcdad'}
+  - {seq: 10, role: markers, filename: assets/KR6v0528_010.markers.yaml, hash: 'sha256:0f4ed8513db2c23eeaf0cecadb59130b1a4c6ecd825cc34b658b0f66b2a663cc'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 版本說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-2
+    span:
+    - front
+    - 560
+    - 560
+  label: 卷首
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-3
+    span:
+    - front
+    - 560
+    - 560
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-4
+    span:
+    - front
+    - 940
+    - 940
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-5
+    span:
+    - front
+    - 1413
+    - 1413
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-6
+    span:
+    - front
+    - 1506
+    - 1506
+  label: 宸翰
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-7
+    span:
+    - front
+    - 1530
+    - 1530
+  label: 世祖章皇帝
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-8
+    span:
+    - front
+    - 1535
+    - 1535
+  label: 額
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-9
+    span:
+    - front
+    - 1541
+    - 1541
+  label: 聖祖仁皇帝
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-10
+    span:
+    - front
+    - 1546
+    - 1546
+  label: 詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-11
+    span:
+    - front
+    - 1547
+    - 1547
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-12
+    span:
+    - front
+    - 1622
+    - 1622
+  label: 額
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-13
+    span:
+    - front
+    - 1644
+    - 1644
+  label: 御賜
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-14
+    span:
+    - front
+    - 1652
+    - 1652
+  label: 御碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-15
+    span:
+    - front
+    - 1702
+    - 1702
+  label: 世宗憲皇帝
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-16
+    span:
+    - front
+    - 1707
+    - 1707
+  label: 聯
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-17
+    span:
+    - front
+    - 1725
+    - 1725
+  label: 皇上清高宗皇帝
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-18
+    span:
+    - front
+    - 1727
+    - 1727
+  label: 詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-19
+    span:
+    - front
+    - 1728
+    - 1728
+  label: 平山堂作
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-20
+    span:
+    - front
+    - 1792
+    - 1792
+  label: 平山堂一律
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-21
+    span:
+    - front
+    - 1857
+    - 1857
+  label: 雨中遊平山堂一律
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-22
+    span:
+    - front
+    - 1927
+    - 1927
+  label: 自高旻寺行宮再遊平山堂即景六首
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-23
+    span:
+    - front
+    - 2110
+    - 2110
+  label: 功德山
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-24
+    span:
+    - front
+    - 2158
+    - 2158
+  label: 蓮性寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-25
+    span:
+    - front
+    - 2194
+    - 2194
+  label: 慧因寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-26
+    span:
+    - front
+    - 2229
+    - 2229
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-27
+    span:
+    - front
+    - 2292
+    - 2292
+  label: 又絕句一首
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-28
+    span:
+    - front
+    - 2329
+    - 2329
+  label: 又絕句八首
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-29
+    span:
+    - front
+    - 2560
+    - 2560
+  label: 再遊平山堂作
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-30
+    span:
+    - front
+    - 2664
+    - 2664
+  label: 遊平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-31
+    span:
+    - front
+    - 2730
+    - 2730
+  label: 題蓮性寺作
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-32
+    span:
+    - front
+    - 2767
+    - 2767
+  label: 題慧因寺作
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-33
+    span:
+    - front
+    - 2804
+    - 2804
+  label: 平山堂絕句八首
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-34
+    span:
+    - front
+    - 3037
+    - 3037
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-35
+    span:
+    - front
+    - 3100
+    - 3100
+  label: 功德林
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-36
+    span:
+    - front
+    - 3197
+    - 3197
+  label: 再遊平山堂即景八首
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-37
+    span:
+    - front
+    - 3434
+    - 3434
+  label: 額
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-38
+    span:
+    - front
+    - 3525
+    - 3525
+  label: 聯
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-39
+    span:
+    - front
+    - 3822
+    - 3822
+  label: 碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-40
+    span:
+    - front
+    - 4237
+    - 4237
+  label: 御賜
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-41
+    span:
+    - front
+    - 4617
+    - 4617
+  label: 名勝全圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-42
+    span:
+    - front
+    - 4621
+    - 4621
+  label: 圖一
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-43
+    span:
+    - front
+    - 4630
+    - 4630
+  label: 圖二
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-44
+    span:
+    - front
+    - 4651
+    - 4651
+  label: 圖三
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0528_GA_000-mulu-45
+    span:
+    - front
+    - 4658
+    - 4658
+  label: 圖四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-juan-start
+    span:
+    - body
+    - 0
+    - 6062
+  label: 平山堂圖志卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 名勝上
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 蜀岡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-3
+    span:
+    - body
+    - 591
+    - 591
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-4
+    span:
+    - body
+    - 1206
+    - 1206
+  label: 衍春臺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-5
+    span:
+    - body
+    - 1273
+    - 1273
+  label: 真賞樓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-6
+    span:
+    - body
+    - 1368
+    - 1368
+  label: 洛春堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-7
+    span:
+    - body
+    - 1409
+    - 1409
+  label: 平山堂西園
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-8
+    span:
+    - body
+    - 1770
+    - 1770
+  label: 第五泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-9
+    span:
+    - body
+    - 2223
+    - 2223
+  label: 法淨寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-10
+    span:
+    - body
+    - 2767
+    - 2767
+  label: 雲蓋堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-11
+    span:
+    - body
+    - 2802
+    - 2802
+  label: 平遠樓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-12
+    span:
+    - body
+    - 2902
+    - 2902
+  label: 萬松亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-13
+    span:
+    - body
+    - 2970
+    - 2970
+  label: 觀音寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-14
+    span:
+    - body
+    - 3692
+    - 3692
+  label: 聖祖御碑亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-15
+    span:
+    - body
+    - 3743
+    - 3743
+  label: 五烈祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-16
+    span:
+    - body
+    - 3971
+    - 3971
+  label: 司徒廟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-17
+    span:
+    - body
+    - 4977
+    - 4977
+  label: 粟菴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-18
+    span:
+    - body
+    - 5005
+    - 5005
+  label: 范公祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-19
+    span:
+    - body
+    - 5136
+    - 5136
+  label: 胡公祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0528_GA_001-mulu-20
+    span:
+    - body
+    - 5386
+    - 5386
+  label: 砲山河
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-juan-start
+    span:
+    - body
+    - 0
+    - 7816
+  label: 平山堂圖志卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 名勝下
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 小香雪
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-3
+    span:
+    - body
+    - 140
+    - 140
+  label: 松嶺長風
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-4
+    span:
+    - body
+    - 178
+    - 178
+  label: 雙峰雲棧
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-5
+    span:
+    - body
+    - 354
+    - 354
+  label: 山亭野眺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-6
+    span:
+    - body
+    - 482
+    - 482
+  label: 慧因寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-7
+    span:
+    - body
+    - 556
+    - 556
+  label: 斗姥宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-8
+    span:
+    - body
+    - 583
+    - 583
+  label: 城闉清梵
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-9
+    span:
+    - body
+    - 738
+    - 738
+  label: 芍園
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-10
+    span:
+    - body
+    - 785
+    - 785
+  label: 卷石洞天
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-11
+    span:
+    - body
+    - 1056
+    - 1056
+  label: 西園曲水
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-12
+    span:
+    - body
+    - 1218
+    - 1218
+  label: 虹橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-13
+    span:
+    - body
+    - 1351
+    - 1351
+  label: 淨香園
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-14
+    span:
+    - body
+    - 2040
+    - 2040
+  label: 趣園
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-15
+    span:
+    - body
+    - 2573
+    - 2573
+  label: 長春橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-16
+    span:
+    - body
+    - 2583
+    - 2583
+  label: 蓮花橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-17
+    span:
+    - body
+    - 2631
+    - 2631
+  label: 白塔晴雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-18
+    span:
+    - body
+    - 2898
+    - 2898
+  label: 水竹居
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-19
+    span:
+    - body
+    - 3380
+    - 3380
+  label: 錦泉花嶼
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-20
+    span:
+    - body
+    - 3723
+    - 3723
+  label: 尺五樓
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-21
+    span:
+    - body
+    - 3812
+    - 3812
+  label: 萬松疉翠、春流畫舫
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-22
+    span:
+    - body
+    - 4052
+    - 4052
+  label: 高詠樓
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-23
+    span:
+    - body
+    - 4344
+    - 4344
+  label: 三賢祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-24
+    span:
+    - body
+    - 4595
+    - 4595
+  label: 篠園花瑞
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-25
+    span:
+    - body
+    - 4682
+    - 4682
+  label: 紅藥橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-26
+    span:
+    - body
+    - 4761
+    - 4761
+  label: 熙春臺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-27
+    span:
+    - body
+    - 4959
+    - 4959
+  label: 法海橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-28
+    span:
+    - body
+    - 5020
+    - 5020
+  label: 蓮性寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-29
+    span:
+    - body
+    - 5357
+    - 5357
+  label: 郝公祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-30
+    span:
+    - body
+    - 5393
+    - 5393
+  label: 雲山閣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-31
+    span:
+    - body
+    - 5519
+    - 5519
+  label: 桃花塢
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-32
+    span:
+    - body
+    - 5607
+    - 5607
+  label: 長春嶺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-33
+    span:
+    - body
+    - 5713
+    - 5713
+  label: 韓園
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-34
+    span:
+    - body
+    - 5748
+    - 5748
+  label: 長堤春柳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-35
+    span:
+    - body
+    - 5857
+    - 5857
+  label: 冶春詩社
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-36
+    span:
+    - body
+    - 6055
+    - 6055
+  label: 倚虹園
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-37
+    span:
+    - body
+    - 6533
+    - 6533
+  label: 九峯園
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-38
+    span:
+    - body
+    - 7138
+    - 7138
+  label: 臨水紅霞、平岡豔雪
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0528_GA_002-mulu-39
+    span:
+    - body
+    - 7452
+    - 7452
+  label: 邗上農桑、杏花村舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-juan-start
+    span:
+    - body
+    - 0
+    - 2932
+  label: 平山堂圖志卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 藝文一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-3
+    span:
+    - body
+    - 11
+    - 11
+  label: 宋
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-4
+    span:
+    - body
+    - 12
+    - 12
+  label: 波光亭賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-5
+    span:
+    - body
+    - 272
+    - 272
+  label: 國朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-6
+    span:
+    - body
+    - 274
+    - 274
+  label: 平山堂賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-7
+    span:
+    - body
+    - 1197
+    - 1197
+  label: 平山堂賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-8
+    span:
+    - body
+    - 1992
+    - 1992
+  label: 平樓賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-9
+    span:
+    - body
+    - 2228
+    - 2228
+  label: 洛春堂牡丹賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0528_GA_003-mulu-10
+    span:
+    - body
+    - 2703
+    - 2703
+  label: 雲山閣賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-juan-start
+    span:
+    - body
+    - 0
+    - 3892
+  label: 平山堂圖志卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 藝文二
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 詩一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-3
+    span:
+    - body
+    - 12
+    - 12
+  label: 唐
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-4
+    span:
+    - body
+    - 13
+    - 13
+  label: 棲靈塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-5
+    span:
+    - body
+    - 119
+    - 119
+  label: 秋日登揚州棲靈寺塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-6
+    span:
+    - body
+    - 210
+    - 210
+  label: 登廣陵棲靈寺塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-7
+    span:
+    - body
+    - 309
+    - 309
+  label: 登廣陵棲靈寺塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-8
+    span:
+    - body
+    - 358
+    - 358
+  label: 登棲靈寺塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-9
+    span:
+    - body
+    - 405
+    - 405
+  label: 同樂天登棲靈寺塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-10
+    span:
+    - body
+    - 444
+    - 444
+  label: 與夢得同登棲靈寺塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-11
+    span:
+    - body
+    - 484
+    - 484
+  label: 宋
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-12
+    span:
+    - body
+    - 485
+    - 485
+  label: 登平山堂，寄永叔内翰
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-13
+    span:
+    - body
+    - 552
+    - 552
+  label: 和劉原父平山堂見寄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-14
+    span:
+    - body
+    - 620
+    - 620
+  label: 與夏侯繹、張唐民遊蜀岡大明寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-15
+    span:
+    - body
+    - 676
+    - 676
+  label: 大明寺平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-16
+    span:
+    - body
+    - 725
+    - 725
+  label: 和永叔荅劉原甫遊平山堂寄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-17
+    span:
+    - body
+    - 796
+    - 796
+  label: 平山堂留題
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-18
+    span:
+    - body
+    - 888
+    - 888
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-19
+    span:
+    - body
+    - 950
+    - 950
+  label: 平山堂寄歐陽公二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-20
+    span:
+    - body
+    - 1073
+    - 1073
+  label: 平山堂次王居卿祠部韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-21
+    span:
+    - body
+    - 1141
+    - 1141
+  label: 次韻蘇伯固遊蜀岡，送李孝博奉使嶺表
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-22
+    span:
+    - body
+    - 1259
+    - 1259
+  label: 谷林堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-23
+    span:
+    - body
+    - 1344
+    - 1344
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-24
+    span:
+    - body
+    - 1405
+    - 1405
+  label: 雲山閣致語
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-25
+    span:
+    - body
+    - 1566
+    - 1566
+  label: 次子由平山堂韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-26
+    span:
+    - body
+    - 1631
+    - 1631
+  label: 觀劉侍讀、姚秘丞、孫處士平山堂寄歐陽公唱和詩，作絕句
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-27
+    span:
+    - body
+    - 1685
+    - 1685
+  label: 席上聽唱感懷而作
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-28
+    span:
+    - body
+    - 1752
+    - 1752
+  label: 揚州絕句
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-29
+    span:
+    - body
+    - 1801
+    - 1801
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-30
+    span:
+    - body
+    - 1863
+    - 1863
+  label: 谷林堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-31
+    span:
+    - body
+    - 1928
+    - 1928
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-32
+    span:
+    - body
+    - 1961
+    - 1961
+  label: 登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-33
+    span:
+    - body
+    - 2024
+    - 2024
+  label: 同狼山印老早飯建隆，遂登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-34
+    span:
+    - body
+    - 2161
+    - 2161
+  label: 次韻趙帥登平山堂詩二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-35
+    span:
+    - body
+    - 2286
+    - 2286
+  label: 同似表叔，易置酒平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-36
+    span:
+    - body
+    - 2354
+    - 2354
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-37
+    span:
+    - body
+    - 2415
+    - 2415
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-38
+    span:
+    - body
+    - 2476
+    - 2476
+  label: 官滿將歸，與同幕別平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-39
+    span:
+    - body
+    - 2545
+    - 2545
+  label: 平山堂弔古
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-40
+    span:
+    - body
+    - 2608
+    - 2608
+  label: 平山堂觀雨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-41
+    span:
+    - body
+    - 2644
+    - 2644
+  label: 元
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-42
+    span:
+    - body
+    - 2645
+    - 2645
+  label: 登平山堂故址
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-43
+    span:
+    - body
+    - 2710
+    - 2710
+  label: 平山堂次黃先生韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-44
+    span:
+    - body
+    - 2860
+    - 2860
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-45
+    span:
+    - body
+    - 2889
+    - 2889
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-46
+    span:
+    - body
+    - 2922
+    - 2922
+  label: 明
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-47
+    span:
+    - body
+    - 2923
+    - 2923
+  label: 揚州
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-48
+    span:
+    - body
+    - 2955
+    - 2955
+  label: 宴蜀岡閣
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-49
+    span:
+    - body
+    - 3017
+    - 3017
+  label: 三先生祠詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-50
+    span:
+    - body
+    - 3080
+    - 3080
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-51
+    span:
+    - body
+    - 3142
+    - 3142
+  label: 觀音寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-52
+    span:
+    - body
+    - 3188
+    - 3188
+  label: 揚州李白二運長邀同登觀音閣
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-53
+    span:
+    - body
+    - 3243
+    - 3243
+  label: 白戶部招遊平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-54
+    span:
+    - body
+    - 3282
+    - 3282
+  label: 春日同社中諸君陪孫將軍飲平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-55
+    span:
+    - body
+    - 3339
+    - 3339
+  label: 平山堂歌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-56
+    span:
+    - body
+    - 3541
+    - 3541
+  label: 登平山堂有感，同黃幼石賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-57
+    span:
+    - body
+    - 3611
+    - 3611
+  label: 平山堂雪望二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-58
+    span:
+    - body
+    - 3701
+    - 3701
+  label: 同諸子泛舟平山堂，酌第五泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-59
+    span:
+    - body
+    - 3772
+    - 3772
+  label: 平山堂看荷花
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0528_GA_004-mulu-60
+    span:
+    - body
+    - 3821
+    - 3821
+  label: 登平山堂，觀江南諸山，值雨復晴
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-juan-start
+    span:
+    - body
+    - 0
+    - 6550
+  label: 平山堂圖志卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 藝文三
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 詩二
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-3
+    span:
+    - body
+    - 12
+    - 12
+  label: 國朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-4
+    span:
+    - body
+    - 14
+    - 14
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-5
+    span:
+    - body
+    - 48
+    - 48
+  label: 平山堂作二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-6
+    span:
+    - body
+    - 113
+    - 113
+  label: 冶春絕句
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-7
+    span:
+    - body
+    - 411
+    - 411
+  label: 春杪登平山堂眺江南山
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-8
+    span:
+    - body
+    - 452
+    - 452
+  label: 宗定九畫紅橋小景，于便面見，寄賦懷二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-9
+    span:
+    - body
+    - 528
+    - 528
+  label: 奉答吳江顧樵水兼寄茂倫定九
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-10
+    span:
+    - body
+    - 696
+    - 696
+  label: 泛紅橋同諸人
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-11
+    span:
+    - body
+    - 763
+    - 763
+  label: 送諸人入都
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-12
+    span:
+    - body
+    - 999
+    - 999
+  label: 紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-13
+    span:
+    - body
+    - 1032
+    - 1032
+  label: 丙午小春，同曹子顧、宋荔裳、王西樵諸先生讌集紅橋園亭，分得青暉二字
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-14
+    span:
+    - body
+    - 1144
+    - 1144
+  label: 招林茂之先生、劉公㦷比部小飲紅橋野園
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-15
+    span:
+    - body
+    - 1220
+    - 1220
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-16
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 揚州懷古雜詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-17
+    span:
+    - body
+    - 1302
+    - 1302
+  label: 雨中過平山堂飲
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-18
+    span:
+    - body
+    - 1368
+    - 1368
+  label: 紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-19
+    span:
+    - body
+    - 1401
+    - 1401
+  label: 九日同人讌集，限登平山堂四韻，兼寄金長真太守
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-20
+    span:
+    - body
+    - 1583
+    - 1583
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-21
+    span:
+    - body
+    - 1699
+    - 1699
+  label: 平山堂二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-22
+    span:
+    - body
+    - 1786
+    - 1786
+  label: 紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-23
+    span:
+    - body
+    - 1835
+    - 1835
+  label: 平山堂社集
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-24
+    span:
+    - body
+    - 1882
+    - 1882
+  label: 平山堂雜感，和蘇江陵韻二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-25
+    span:
+    - body
+    - 1976
+    - 1976
+  label: 蔣前民招集紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-26
+    span:
+    - body
+    - 2026
+    - 2026
+  label: 秋日，郡中諸友招飲平山堂舊址，因議修復，分得寒字，賦成二十韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-27
+    span:
+    - body
+    - 2254
+    - 2254
+  label: 初冬，泛舟遊棲靈寺，訪平山堂舊址二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-28
+    span:
+    - body
+    - 2353
+    - 2353
+  label: 金長真太守興復平山堂落成讌集紀事
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-29
+    span:
+    - body
+    - 2971
+    - 2971
+  label: 訪大明寺泉，同張介子、蔣子久
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-30
+    span:
+    - body
+    - 3085
+    - 3085
+  label: 分賦古蹟，得第五泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-31
+    span:
+    - body
+    - 3196
+    - 3196
+  label: 第五泉歌
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-32
+    span:
+    - body
+    - 3467
+    - 3467
+  label: 紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-33
+    span:
+    - body
+    - 3512
+    - 3512
+  label: 同人泛舟登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-34
+    span:
+    - body
+    - 3743
+    - 3743
+  label: 金觀察招同人集平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-35
+    span:
+    - body
+    - 3906
+    - 3906
+  label: 步平山堂舊址，有懷六一居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-36
+    span:
+    - body
+    - 4060
+    - 4060
+  label: 郡伯金公復建平山堂，招同諸君讌集，限五言排律得五十韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-37
+    span:
+    - body
+    - 4607
+    - 4607
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-38
+    span:
+    - body
+    - 4632
+    - 4632
+  label: 乙巳春夜讀王阮亭先生紅橋冶春諸絕句，漫作二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-39
+    span:
+    - body
+    - 4712
+    - 4712
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-40
+    span:
+    - body
+    - 4745
+    - 4745
+  label: 汪季甪平山結夏
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-41
+    span:
+    - body
+    - 4782
+    - 4782
+  label: 平山堂落成四首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-42
+    span:
+    - body
+    - 4952
+    - 4952
+  label: 暮秋紅橋野望，呈金長真郡伯
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-43
+    span:
+    - body
+    - 5007
+    - 5007
+  label: 邱侍講招同人汎舟登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-44
+    span:
+    - body
+    - 5153
+    - 5153
+  label: 人日諸子遊平山堂，大雪驟至，飲真賞樓，走筆得三十六韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-45
+    span:
+    - body
+    - 5585
+    - 5585
+  label: 同友人泛舟游平山新堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-46
+    span:
+    - body
+    - 5638
+    - 5638
+  label: 金長真太守興復平山堂，落成讌集紀事
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-47
+    span:
+    - body
+    - 6097
+    - 6097
+  label: 揚州金太守修復平山堂，讌集和曹侍郎韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0528_GA_005-mulu-48
+    span:
+    - body
+    - 6337
+    - 6337
+  label: 上巳平山堂修褉，分得急字
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-juan-start
+    span:
+    - body
+    - 0
+    - 8489
+  label: 平山堂圖志卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 藝文四
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 詩三
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-3
+    span:
+    - body
+    - 12
+    - 12
+  label: 國朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-4
+    span:
+    - body
+    - 14
+    - 14
+  label: 恭和御製平山堂原韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-5
+    span:
+    - body
+    - 82
+    - 82
+  label: 平山堂應制欽限七律體用八齊韻二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-6
+    span:
+    - body
+    - 213
+    - 213
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-7
+    span:
+    - body
+    - 258
+    - 258
+  label: 過平山堂，懷王阮亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-8
+    span:
+    - body
+    - 325
+    - 325
+  label: 平山堂次東山先生韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-9
+    span:
+    - body
+    - 477
+    - 477
+  label: 泛廣陵西鄙至平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-10
+    span:
+    - body
+    - 545
+    - 545
+  label: 平山堂中秋讌集，奉酬金長真觀察二十四韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-11
+    span:
+    - body
+    - 806
+    - 806
+  label: 和王阮亭先生九日登平山堂雜感
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-12
+    span:
+    - body
+    - 879
+    - 879
+  label: 紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-13
+    span:
+    - body
+    - 924
+    - 924
+  label: 蜀岡
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-14
+    span:
+    - body
+    - 957
+    - 957
+  label: 避暑平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-15
+    span:
+    - body
+    - 1048
+    - 1048
+  label: 記平山堂相別慧公畧無消息
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-16
+    span:
+    - body
+    - 1090
+    - 1090
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-17
+    span:
+    - body
+    - 1146
+    - 1146
+  label: 初冬同人集飲平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-18
+    span:
+    - body
+    - 1267
+    - 1267
+  label: 至日同梁藥亭暨同社諸子讌集登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-19
+    span:
+    - body
+    - 1343
+    - 1343
+  label: 遊平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-20
+    span:
+    - body
+    - 1406
+    - 1406
+  label: 早春泛舟至平山堂分韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-21
+    span:
+    - body
+    - 1446
+    - 1446
+  label: 戊子暮春書平山堂壁呈麗杲和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-22
+    span:
+    - body
+    - 1491
+    - 1491
+  label: 春日登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-23
+    span:
+    - body
+    - 1560
+    - 1560
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-24
+    span:
+    - body
+    - 1646
+    - 1646
+  label: 登平山堂分賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-25
+    span:
+    - body
+    - 1711
+    - 1711
+  label: 上已平山堂試第五泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-26
+    span:
+    - body
+    - 1778
+    - 1778
+  label: 上已登平山堂修禊
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-27
+    span:
+    - body
+    - 1989
+    - 1989
+  label: 紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-28
+    span:
+    - body
+    - 2094
+    - 2094
+  label: 暮登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-29
+    span:
+    - body
+    - 2142
+    - 2142
+  label: 同賀天士出郭雨驟不得到平山
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-30
+    span:
+    - body
+    - 2213
+    - 2213
+  label: 揚州
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-31
+    span:
+    - body
+    - 2274
+    - 2274
+  label: 上已過平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-32
+    span:
+    - body
+    - 2343
+    - 2343
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-33
+    span:
+    - body
+    - 2376
+    - 2376
+  label: 由紅橋至平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-34
+    span:
+    - body
+    - 2414
+    - 2414
+  label: 遊平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-35
+    span:
+    - body
+    - 2461
+    - 2461
+  label: 平山堂懷古二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-36
+    span:
+    - body
+    - 2583
+    - 2583
+  label: 揚州懷古
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-37
+    span:
+    - body
+    - 2679
+    - 2679
+  label: 平山堂懷古
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-38
+    span:
+    - body
+    - 2907
+    - 2907
+  label: 平山堂讌集用壁間坡公次王居卿祠部韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-39
+    span:
+    - body
+    - 2983
+    - 2983
+  label: 議復保障湖舊蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-40
+    span:
+    - body
+    - 3073
+    - 3073
+  label: 汪木缾招同諸子花朝集平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-41
+    span:
+    - body
+    - 3173
+    - 3173
+  label: 汪木缾招同諸子花朝集平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-42
+    span:
+    - body
+    - 3304
+    - 3304
+  label: 汪木缾招同諸子花朝集平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-43
+    span:
+    - body
+    - 3404
+    - 3404
+  label: 議復保障湖舊蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-44
+    span:
+    - body
+    - 3494
+    - 3494
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-45
+    span:
+    - body
+    - 3556
+    - 3556
+  label: 重九，前三日平山堂和友人韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-46
+    span:
+    - body
+    - 3627
+    - 3627
+  label: 八月十六夜平山堂待月
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-47
+    span:
+    - body
+    - 3800
+    - 3800
+  label: 過平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-48
+    span:
+    - body
+    - 3863
+    - 3863
+  label: 載酒遊平山堂，即目成韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-49
+    span:
+    - body
+    - 3904
+    - 3904
+  label: 游平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-50
+    span:
+    - body
+    - 3951
+    - 3951
+  label: 平山堂燕集，用韓孟會合聯句韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-51
+    span:
+    - body
+    - 4319
+    - 4319
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-52
+    span:
+    - body
+    - 4465
+    - 4465
+  label: 議復保障湖舊蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-53
+    span:
+    - body
+    - 4555
+    - 4555
+  label: 蜀岡尋古蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-54
+    span:
+    - body
+    - 4619
+    - 4619
+  label: 遊平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-55
+    span:
+    - body
+    - 4681
+    - 4681
+  label: 寄題蓮性寺東園
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-56
+    span:
+    - body
+    - 4746
+    - 4746
+  label: 冬日登平山堂，和王阮亭先生韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-57
+    span:
+    - body
+    - 4943
+    - 4943
+  label: 遊蓮性寺東園，贈賀吳村二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-58
+    span:
+    - body
+    - 5078
+    - 5078
+  label: 揚州東園
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-59
+    span:
+    - body
+    - 5124
+    - 5124
+  label: 寒食前五日泛舟紅橋二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-60
+    span:
+    - body
+    - 5193
+    - 5193
+  label: 曉上平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-61
+    span:
+    - body
+    - 5257
+    - 5257
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-62
+    span:
+    - body
+    - 5319
+    - 5319
+  label: 同程友聲紅橋夜汎
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-63
+    span:
+    - body
+    - 5357
+    - 5357
+  label: 四月十八日同人泛舟紅橋，登平山堂，送全紹衣入京
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-64
+    span:
+    - body
+    - 5520
+    - 5520
+  label: 程洴江編修招集篠園水亭分韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-65
+    span:
+    - body
+    - 5575
+    - 5575
+  label: 茅司徒廟迎送神辭
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-66
+    span:
+    - body
+    - 5934
+    - 5934
+  label: 五烈祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-67
+    span:
+    - body
+    - 6199
+    - 6199
+  label: 同人泛舟紅橋至平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-68
+    span:
+    - body
+    - 6288
+    - 6288
+  label: 萬松亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-69
+    span:
+    - body
+    - 6374
+    - 6374
+  label: 夏日遊平山堂遇雨
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-70
+    span:
+    - body
+    - 6534
+    - 6534
+  label: 祝荔亭招同高西唐、厲樊榭泛舟紅橋登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-71
+    span:
+    - body
+    - 6701
+    - 6701
+  label: 平山堂秋望
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-72
+    span:
+    - body
+    - 6748
+    - 6748
+  label: 初冬嶰谷招遊平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-73
+    span:
+    - body
+    - 6799
+    - 6799
+  label: 獨游紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-74
+    span:
+    - body
+    - 6845
+    - 6845
+  label: 上元日遊平山堂晚歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-75
+    span:
+    - body
+    - 6912
+    - 6912
+  label: 重濬保障湖
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-76
+    span:
+    - body
+    - 6975
+    - 6975
+  label: 上元後一夕南圻招遊平山堂看月四首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-77
+    span:
+    - body
+    - 7105
+    - 7105
+  label: 秋日放舟紅橋小飲
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-78
+    span:
+    - body
+    - 7171
+    - 7171
+  label: 紅橋秋禊詞四首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-79
+    span:
+    - body
+    - 7292
+    - 7292
+  label: 平山堂秋望
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-80
+    span:
+    - body
+    - 7340
+    - 7340
+  label: 夏日集篠園
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-81
+    span:
+    - body
+    - 7388
+    - 7388
+  label: 東園春雨堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-82
+    span:
+    - body
+    - 7424
+    - 7424
+  label: 秋日篠園分韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-83
+    span:
+    - body
+    - 7543
+    - 7543
+  label: 南園池上十二韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-84
+    span:
+    - body
+    - 7673
+    - 7673
+  label: 上元後一夕南圻招遊平山堂看月二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-85
+    span:
+    - body
+    - 7748
+    - 7748
+  label: 平山堂秋望
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-86
+    span:
+    - body
+    - 7812
+    - 7812
+  label: 自浙西歸里登平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-87
+    span:
+    - body
+    - 7880
+    - 7880
+  label: 上元後一夕南圻招遊平山堂看月二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-88
+    span:
+    - body
+    - 7955
+    - 7955
+  label: 上元後一夕招同人遊平山堂看月二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-89
+    span:
+    - body
+    - 8030
+    - 8030
+  label: 秋夜宴平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-90
+    span:
+    - body
+    - 8079
+    - 8079
+  label: 平山堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-91
+    span:
+    - body
+    - 8140
+    - 8140
+  label: 蓮性寺東園作
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0528_GA_006-mulu-92
+    span:
+    - body
+    - 8336
+    - 8336
+  label: 八月十六夜平山堂待月
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-juan-start
+    span:
+    - body
+    - 0
+    - 4132
+  label: 平山堂圖志卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 藝文五
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 詩餘
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-3
+    span:
+    - body
+    - 12
+    - 12
+  label: 宋
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-4
+    span:
+    - body
+    - 13
+    - 13
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-5
+    span:
+    - body
+    - 70
+    - 70
+  label: 西江月
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-6
+    span:
+    - body
+    - 128
+    - 128
+  label: 菩薩鬘
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-7
+    span:
+    - body
+    - 203
+    - 203
+  label: 八聲甘州
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-8
+    span:
+    - body
+    - 317
+    - 317
+  label: 虞美人
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-9
+    span:
+    - body
+    - 379
+    - 379
+  label: 水調歌頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-10
+    span:
+    - body
+    - 487
+    - 487
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-11
+    span:
+    - body
+    - 548
+    - 548
+  label: 絳都春
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-12
+    span:
+    - body
+    - 660
+    - 660
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-13
+    span:
+    - body
+    - 720
+    - 720
+  label: 好事近
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-14
+    span:
+    - body
+    - 781
+    - 781
+  label: 摸魚兒
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-15
+    span:
+    - body
+    - 915
+    - 915
+  label: 唐多令
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-16
+    span:
+    - body
+    - 990
+    - 990
+  label: 元
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-17
+    span:
+    - body
+    - 991
+    - 991
+  label: 臨江仙
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-18
+    span:
+    - body
+    - 1066
+    - 1066
+  label: 國朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-19
+    span:
+    - body
+    - 1068
+    - 1068
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-20
+    span:
+    - body
+    - 1125
+    - 1125
+  label: 浣溪沙二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-21
+    span:
+    - body
+    - 1221
+    - 1221
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-22
+    span:
+    - body
+    - 1282
+    - 1282
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-23
+    span:
+    - body
+    - 1343
+    - 1343
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-24
+    span:
+    - body
+    - 1402
+    - 1402
+  label: 江月晃重山
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-25
+    span:
+    - body
+    - 1466
+    - 1466
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-26
+    span:
+    - body
+    - 1526
+    - 1526
+  label: 揚州慢
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-27
+    span:
+    - body
+    - 1636
+    - 1636
+  label: 東風第一枝
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-28
+    span:
+    - body
+    - 1760
+    - 1760
+  label: 念奴嬌
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-29
+    span:
+    - body
+    - 1884
+    - 1884
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-30
+    span:
+    - body
+    - 2060
+    - 2060
+  label: 長相思
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-31
+    span:
+    - body
+    - 2109
+    - 2109
+  label: 賣花聲
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-32
+    span:
+    - body
+    - 2178
+    - 2178
+  label: 揚州慢
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-33
+    span:
+    - body
+    - 2286
+    - 2286
+  label: 念奴嬌
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-34
+    span:
+    - body
+    - 2412
+    - 2412
+  label: 水調歌頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-35
+    span:
+    - body
+    - 2531
+    - 2531
+  label: 山花子
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-36
+    span:
+    - body
+    - 2589
+    - 2589
+  label: 雙調望江南
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-37
+    span:
+    - body
+    - 2659
+    - 2659
+  label: 滿庭芳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-38
+    span:
+    - body
+    - 2764
+    - 2764
+  label: 點絳唇
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-39
+    span:
+    - body
+    - 2813
+    - 2813
+  label: 偷聲木蘭花
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-40
+    span:
+    - body
+    - 2875
+    - 2875
+  label: 望江南
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-41
+    span:
+    - body
+    - 2910
+    - 2910
+  label: 齊天樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-42
+    span:
+    - body
+    - 3024
+    - 3024
+  label: 湘月
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-43
+    span:
+    - body
+    - 3191
+    - 3191
+  label: 龍山會
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-44
+    span:
+    - body
+    - 3328
+    - 3328
+  label: 采桑子
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-45
+    span:
+    - body
+    - 3391
+    - 3391
+  label: 湘月
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-46
+    span:
+    - body
+    - 3501
+    - 3501
+  label: 木蘭花慢
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-47
+    span:
+    - body
+    - 3621
+    - 3621
+  label: 梅花引
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-48
+    span:
+    - body
+    - 3726
+    - 3726
+  label: 齊天樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-49
+    span:
+    - body
+    - 3839
+    - 3839
+  label: 齊天樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0528_GA_007-mulu-50
+    span:
+    - body
+    - 3951
+    - 3951
+  label: 三臺
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-juan-start
+    span:
+    - body
+    - 0
+    - 5775
+  label: 平山堂圖志卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 藝文六
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 記一
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-3
+    span:
+    - body
+    - 12
+    - 12
+  label: 宋
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-4
+    span:
+    - body
+    - 13
+    - 13
+  label: 大明寺水記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-5
+    span:
+    - body
+    - 547
+    - 547
+  label: 重修平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-6
+    span:
+    - body
+    - 1077
+    - 1077
+  label: 九曲池新亭記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-7
+    span:
+    - body
+    - 1564
+    - 1564
+  label: 維揚龍廟記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-8
+    span:
+    - body
+    - 2288
+    - 2288
+  label: 平山堂後記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-9
+    span:
+    - body
+    - 2551
+    - 2551
+  label: 平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-10
+    span:
+    - body
+    - 3077
+    - 3077
+  label: 明
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-11
+    span:
+    - body
+    - 3078
+    - 3078
+  label: 功德山觀音禪寺記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-12
+    span:
+    - body
+    - 3626
+    - 3626
+  label: 重修大明寺碑記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-13
+    span:
+    - body
+    - 4147
+    - 4147
+  label: 重修法海橋記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-14
+    span:
+    - body
+    - 4521
+    - 4521
+  label: 重修大明寺記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-15
+    span:
+    - body
+    - 5023
+    - 5023
+  label: 廣陵三先生祠堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0528_GA_008-mulu-16
+    span:
+    - body
+    - 5369
+    - 5369
+  label: 重修司徒廟記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-juan-start
+    span:
+    - body
+    - 0
+    - 10384
+  label: 平山堂圖志卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 藝文七
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 記二
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-3
+    span:
+    - body
+    - 12
+    - 12
+  label: 國朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-4
+    span:
+    - body
+    - 14
+    - 14
+  label: 平山受宗和尚法源記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-5
+    span:
+    - body
+    - 368
+    - 368
+  label: 真賞樓記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-6
+    span:
+    - body
+    - 846
+    - 846
+  label: 紅橋游記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-7
+    span:
+    - body
+    - 1152
+    - 1152
+  label: 重建平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-8
+    span:
+    - body
+    - 1690
+    - 1690
+  label: 平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-9
+    span:
+    - body
+    - 2377
+    - 2377
+  label: 重建平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-10
+    span:
+    - body
+    - 2914
+    - 2914
+  label: 修復平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-11
+    span:
+    - body
+    - 3427
+    - 3427
+  label: 修復平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-12
+    span:
+    - body
+    - 3900
+    - 3900
+  label: 修創棲靈寺記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-13
+    span:
+    - body
+    - 4360
+    - 4360
+  label: 重修平山堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-14
+    span:
+    - body
+    - 4787
+    - 4787
+  label: 重濬保障河記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-15
+    span:
+    - body
+    - 5259
+    - 5259
+  label: 萬松亭記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-16
+    span:
+    - body
+    - 5631
+    - 5631
+  label: 五烈祠碑記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-17
+    span:
+    - body
+    - 6538
+    - 6538
+  label: 重修范文正公祠記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-18
+    span:
+    - body
+    - 7000
+    - 7000
+  label: 重修胡安定先生祠記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-19
+    span:
+    - body
+    - 7478
+    - 7478
+  label: 揚州東園記
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-20
+    span:
+    - body
+    - 7886
+    - 7886
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-21
+    span:
+    - body
+    - 7887
+    - 7887
+  label: 國朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-22
+    span:
+    - body
+    - 7889
+    - 7889
+  label: 題東山公平山堂詩後
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-23
+    span:
+    - body
+    - 8164
+    - 8164
+  label: 平山攬勝志序
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-24
+    span:
+    - body
+    - 8603
+    - 8603
+  label: 平山堂小志序
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-25
+    span:
+    - body
+    - 9010
+    - 9010
+  label: 揚州東園題咏序
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-26
+    span:
+    - body
+    - 9321
+    - 9321
+  label: 銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-27
+    span:
+    - body
+    - 9322
+    - 9322
+  label: 國朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-28
+    span:
+    - body
+    - 9324
+    - 9324
+  label: 蜀岡銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-29
+    span:
+    - body
+    - 9441
+    - 9441
+  label: 卓氏四烈墓銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0528_GA_009-mulu-30
+    span:
+    - body
+    - 9672
+    - 9672
+  label: 第五泉銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-juan-start
+    span:
+    - body
+    - 0
+    - 5267
+  label: 平山堂圖志卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 雜識
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 蜀岡名勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-3
+    span:
+    - body
+    - 394
+    - 394
+  label: 李翱：來南錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-4
+    span:
+    - body
+    - 425
+    - 425
+  label: 班支使解大明寺壁題
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-5
+    span:
+    - body
+    - 616
+    - 616
+  label: 歐陽修手簡
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-6
+    span:
+    - body
+    - 682
+    - 682
+  label: 花間行酒
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-7
+    span:
+    - body
+    - 907
+    - 907
+  label: 維揚芍藥
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-8
+    span:
+    - body
+    - 1090
+    - 1090
+  label: 堂前楊柳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-9
+    span:
+    - body
+    - 1187
+    - 1187
+  label: 風流不復
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-10
+    span:
+    - body
+    - 1300
+    - 1300
+  label: 歐公柳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-11
+    span:
+    - body
+    - 1373
+    - 1373
+  label: 山色有無中
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-12
+    span:
+    - body
+    - 1493
+    - 1493
+  label: 烟雨江左
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-13
+    span:
+    - body
+    - 1602
+    - 1602
+  label: 朝中措
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-14
+    span:
+    - body
+    - 1648
+    - 1648
+  label: 十頃玻璃風
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-15
+    span:
+    - body
+    - 1713
+    - 1713
+  label: 烟雨孤鴻跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-16
+    span:
+    - body
+    - 1783
+    - 1783
+  label: 平山堂詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-17
+    span:
+    - body
+    - 1951
+    - 1951
+  label: 似曾相識燕歸來
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-18
+    span:
+    - body
+    - 2121
+    - 2121
+  label: 王君玉
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-19
+    span:
+    - body
+    - 2219
+    - 2219
+  label: 方圭
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-20
+    span:
+    - body
+    - 2290
+    - 2290
+  label: 秦少游
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-21
+    span:
+    - body
+    - 2396
+    - 2396
+  label: 翻手作雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-22
+    span:
+    - body
+    - 2485
+    - 2485
+  label: 遊覽
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-23
+    span:
+    - body
+    - 2604
+    - 2604
+  label: 劉錡
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-24
+    span:
+    - body
+    - 2705
+    - 2705
+  label: 王鑑
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-25
+    span:
+    - body
+    - 2817
+    - 2817
+  label: 李全
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-26
+    span:
+    - body
+    - 3058
+    - 3058
+  label: 斷指
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-27
+    span:
+    - body
+    - 3230
+    - 3230
+  label: 李庭芝
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-28
+    span:
+    - body
+    - 3310
+    - 3310
+  label: 明月樓
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-29
+    span:
+    - body
+    - 3519
+    - 3519
+  label: 三賢
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-30
+    span:
+    - body
+    - 3648
+    - 3648
+  label: 王士禎
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-31
+    span:
+    - body
+    - 3713
+    - 3713
+  label: 廣陵遺事
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-32
+    span:
+    - body
+    - 3916
+    - 3916
+  label: 廉而慎
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-33
+    span:
+    - body
+    - 4013
+    - 4013
+  label: 紅橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-34
+    span:
+    - body
+    - 4070
+    - 4070
+  label: 冶春詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-35
+    span:
+    - body
+    - 4171
+    - 4171
+  label: 廣陵故居
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-36
+    span:
+    - body
+    - 4278
+    - 4278
+  label: 林翁詩作
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-37
+    span:
+    - body
+    - 4423
+    - 4423
+  label: 琴絃詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-38
+    span:
+    - body
+    - 4529
+    - 4529
+  label: 金鎮
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-39
+    span:
+    - body
+    - 4598
+    - 4598
+  label: 汪懋麟
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-40
+    span:
+    - body
+    - 4689
+    - 4689
+  label: 花顛
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-41
+    span:
+    - body
+    - 4750
+    - 4750
+  label: 二十四橋存廢
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-42
+    span:
+    - body
+    - 4800
+    - 4800
+  label: 二十四橋考
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-43
+    span:
+    - body
+    - 5050
+    - 5050
+  label: 杜牧詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-44
+    span:
+    - body
+    - 5159
+    - 5159
+  label: 清明踏青
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0528_GA_010-mulu-45
+    span:
+    - body
+    - 5250
+    - 5250
+  label: 平山堂酒
+  type: mulu
+  level: 1
+hash: sha256:1fd1d5f344373b406d550d27e33dc07b61623661426cce45f243bcb4bf37b4c2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
