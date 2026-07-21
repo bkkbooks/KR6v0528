@@ -19,7 +19,7 @@ metadata:
     short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0528_000-GA.yaml, hash: 'sha256:a79e94f9e1baa7808a43f447bb5214747bf4a7e93e2a3c88563e7acf01a1a2ee'}
+  - {seq: 0, filename: KR6v0528_000-GA.yaml, hash: 'sha256:bcd2553bcd30ac4df7eea85637b93e256c455a4bacbff6fabc3b42ebf4f67fc1'}
   - {seq: 1, filename: KR6v0528_001-GA.yaml, hash: 'sha256:12133815a98ac1b9dd951266dcb3748d65f31a7b38d100965ab963d82c55b53f'}
   - {seq: 2, filename: KR6v0528_002-GA.yaml, hash: 'sha256:e499341c772b3e7c10cf755325f4172e716b6a88a11190aa5d3992ed5396f174'}
   - {seq: 3, filename: KR6v0528_003-GA.yaml, hash: 'sha256:bdce9fbf39b7e64182637d31661f6c3d9a0e88cf2c806381c3c3fab4d9e97844'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6v0528_009-GA.yaml, hash: 'sha256:698010ca89b91e9546001d2c4ece188d443a165e888bb3a645f7584ebb6a4aa5'}
   - {seq: 10, filename: KR6v0528_010-GA.yaml, hash: 'sha256:6c95b13b687a726b985ea4632c8ab1606dfd2c0a9e431991990fbaaa2a0233c9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0528_000-GA.markers.yaml, hash: 'sha256:e3ff8ca75a5596af3b9ffbe0bb85ffd9dc13401ee0c3b44e71130481cc0dfad2'}
+  - {seq: 0, role: markers, filename: assets/KR6v0528_000-GA.markers.yaml, hash: 'sha256:0d52d5a751dd2bd3c8e302e10bc21b9cb3b3c1aba3b56e9107bbe58448bca6aa'}
   - {seq: 1, role: markers, filename: assets/KR6v0528_001-GA.markers.yaml, hash: 'sha256:55c34949ba8e97621174e6a6097c71fbfdf88d9733002027a99d0b356c560a5d'}
   - {seq: 2, role: markers, filename: assets/KR6v0528_002-GA.markers.yaml, hash: 'sha256:8244ce3e9e74172ee46724b429d93b1a8ab904f63eb6eb03075e5cee7fcce104'}
   - {seq: 3, role: markers, filename: assets/KR6v0528_003-GA.markers.yaml, hash: 'sha256:7f824d5a93e21d0ee0f6faff829d7b889cc05f18708d7272224dc5df2af5a90a'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 版本說明
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-2
     span:
-    - front
+    - body
     - 560
     - 560
   label: 卷首
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-3
     span:
-    - front
+    - body
     - 560
     - 560
   label: 序
@@ -77,7 +77,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-4
     span:
-    - front
+    - body
     - 940
     - 940
   label: 凡例
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-5
     span:
-    - front
+    - body
     - 1413
     - 1413
   label: 目錄
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-6
     span:
-    - front
+    - body
     - 1506
     - 1506
   label: 宸翰
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-7
     span:
-    - front
+    - body
     - 1530
     - 1530
   label: 世祖章皇帝
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-8
     span:
-    - front
+    - body
     - 1535
     - 1535
   label: 額
@@ -127,7 +127,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-9
     span:
-    - front
+    - body
     - 1541
     - 1541
   label: 聖祖仁皇帝
@@ -137,7 +137,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-10
     span:
-    - front
+    - body
     - 1546
     - 1546
   label: 詩
@@ -147,7 +147,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-11
     span:
-    - front
+    - body
     - 1547
     - 1547
   label: 平山堂
@@ -157,7 +157,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-12
     span:
-    - front
+    - body
     - 1622
     - 1622
   label: 額
@@ -167,7 +167,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-13
     span:
-    - front
+    - body
     - 1644
     - 1644
   label: 御賜
@@ -177,7 +177,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-14
     span:
-    - front
+    - body
     - 1652
     - 1652
   label: 御碑
@@ -187,7 +187,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-15
     span:
-    - front
+    - body
     - 1702
     - 1702
   label: 世宗憲皇帝
@@ -197,7 +197,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-16
     span:
-    - front
+    - body
     - 1707
     - 1707
   label: 聯
@@ -207,7 +207,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-17
     span:
-    - front
+    - body
     - 1725
     - 1725
   label: 皇上清高宗皇帝
@@ -217,7 +217,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-18
     span:
-    - front
+    - body
     - 1727
     - 1727
   label: 詩
@@ -227,7 +227,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-19
     span:
-    - front
+    - body
     - 1728
     - 1728
   label: 平山堂作
@@ -237,7 +237,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-20
     span:
-    - front
+    - body
     - 1792
     - 1792
   label: 平山堂一律
@@ -247,7 +247,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-21
     span:
-    - front
+    - body
     - 1857
     - 1857
   label: 雨中遊平山堂一律
@@ -257,7 +257,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-22
     span:
-    - front
+    - body
     - 1927
     - 1927
   label: 自高旻寺行宮再遊平山堂即景六首
@@ -267,7 +267,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-23
     span:
-    - front
+    - body
     - 2110
     - 2110
   label: 功德山
@@ -277,7 +277,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-24
     span:
-    - front
+    - body
     - 2158
     - 2158
   label: 蓮性寺
@@ -287,7 +287,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-25
     span:
-    - front
+    - body
     - 2194
     - 2194
   label: 慧因寺
@@ -297,7 +297,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-26
     span:
-    - front
+    - body
     - 2229
     - 2229
   label: 平山堂
@@ -307,7 +307,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-27
     span:
-    - front
+    - body
     - 2292
     - 2292
   label: 又絕句一首
@@ -317,7 +317,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-28
     span:
-    - front
+    - body
     - 2329
     - 2329
   label: 又絕句八首
@@ -327,7 +327,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-29
     span:
-    - front
+    - body
     - 2560
     - 2560
   label: 再遊平山堂作
@@ -337,7 +337,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-30
     span:
-    - front
+    - body
     - 2664
     - 2664
   label: 遊平山堂
@@ -347,7 +347,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-31
     span:
-    - front
+    - body
     - 2730
     - 2730
   label: 題蓮性寺作
@@ -357,7 +357,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-32
     span:
-    - front
+    - body
     - 2767
     - 2767
   label: 題慧因寺作
@@ -367,7 +367,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-33
     span:
-    - front
+    - body
     - 2804
     - 2804
   label: 平山堂絕句八首
@@ -377,7 +377,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-34
     span:
-    - front
+    - body
     - 3037
     - 3037
   label: 平山堂
@@ -387,7 +387,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-35
     span:
-    - front
+    - body
     - 3100
     - 3100
   label: 功德林
@@ -397,7 +397,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-36
     span:
-    - front
+    - body
     - 3197
     - 3197
   label: 再遊平山堂即景八首
@@ -407,7 +407,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-37
     span:
-    - front
+    - body
     - 3434
     - 3434
   label: 額
@@ -417,7 +417,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-38
     span:
-    - front
+    - body
     - 3525
     - 3525
   label: 聯
@@ -427,7 +427,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-39
     span:
-    - front
+    - body
     - 3822
     - 3822
   label: 碑
@@ -437,7 +437,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-40
     span:
-    - front
+    - body
     - 4237
     - 4237
   label: 御賜
@@ -447,7 +447,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-41
     span:
-    - front
+    - body
     - 4617
     - 4617
   label: 名勝全圖
@@ -457,7 +457,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-42
     span:
-    - front
+    - body
     - 4621
     - 4621
   label: 圖一
@@ -467,7 +467,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-43
     span:
-    - front
+    - body
     - 4630
     - 4630
   label: 圖二
@@ -477,7 +477,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-44
     span:
-    - front
+    - body
     - 4651
     - 4651
   label: 圖三
@@ -487,7 +487,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0528_GA_000-mulu-45
     span:
-    - front
+    - body
     - 4658
     - 4658
   label: 圖四
@@ -4693,4 +4693,4 @@ table_of_contents:
   label: 平山堂酒
   type: mulu
   level: 1
-hash: sha256:fec693ac8b257107d45f6538a5b0eb9c2fb3436353509130121f5bf8ef91b6b0
+hash: sha256:1a2a37f5fe8b15eefa5a9de04db08e6cf966e8a39bbddf20d0a8994914a50035
